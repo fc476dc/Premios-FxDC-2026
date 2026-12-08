@@ -115,7 +115,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                         data: {
                             nombre: nombre ? nombre.value.trim() : ""
                         },
-                        emailRedirectTo: `${window.location.origin}/votaciones.html`
+                        emailRedirectTo: new URL("votaciones.html", window.location.href).href
                     }
                 });
 
