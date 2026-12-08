@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votaciones | Premios FxDC 2026</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="encabezado">
+        <img src="assets/logo.png" alt="FxDC Studio" class="logo">
+
+        <h1>PREMIOS FxDC 2026</h1>
+
+        <p>
+            Reconociendo lo mejor de la música,
+            el entretenimiento y las tradiciones de Oaxaca.
+        </p>
+
+        <div id="barra-usuario" class="barra-usuario" hidden>
+            <span id="info-usuario"></span>
+            <button type="button" id="boton-cerrar-sesion" class="boton-cerrar-sesion">
+                Cerrar sesión
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="categorias">
+            <div id="lista-categorias">
+                <p class="descripcion-seccion">Cargando categorías y resultados...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
