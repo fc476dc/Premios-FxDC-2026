@@ -64,6 +64,7 @@ const IMAGENES_POR_NOMBRE = {
     "Dedo Calendero Y Comparsero": "assets/paginas/dedo.jpg",
     "El Testarudo": "assets/paginas/testarudo.jpg",
     "El Perro Fiestero": "assets/paginas/perro.jpg",
+    "La Vida De La Central": "assets/paginas/central.jpg",
 
     // 8. Canción Más Sonada
     "Pican Los Mosquitos": "assets/canciones/mosquitos.jpg",
